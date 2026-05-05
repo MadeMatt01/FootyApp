@@ -126,7 +126,18 @@ LEAGUE_NAMES = {
     "SP2.csv": "Spanish Segunda Division",
     "T1.csv": "Turkish Super Lig",
     "USA.csv": "MLS (USA)",
+    "MEX.csv": "Mexico Liga MX",
     "G1.csv": "Greek Super League",
+    "NOR.csv": "Norway Eliteserien",
+    "JPN.csv": "Japan J1 League",
+    "IRL.csv": "Ireland Premiere Division",
+    "DNK.csv": "Denmark Super League",
+    "SWZ.csv": "Switzerland Super League",
+    "BRA.csv": "Brasileiro Serie A",
+    "ARG.csv": "Argentina Primera League",
+    "CHN.csv": "Chinese Super League",
+    "FIN.csv": "Finland League",
+    "SWE.csv": "Sweden League",
 }
 
 # --- 2. THE UNIVERSAL MAPPER ---
